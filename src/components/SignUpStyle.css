@@ -1,0 +1,31 @@
+.Login{
+    height:300px;
+    width:550px;
+    margin:10px auto;
+    margin-top: 20px;
+    padding:10px;
+    box-shadow: 0px 0px 5px grey;
+    border: 10px;
+}
+.field{
+    height:50px;
+    width:400px;
+    font-size:20px;
+}
+.button1{
+    font-size:16px;
+    color:grey;
+    background-color:white;
+    border-color:white;
+}
+
+.button1.valid {
+    color: #28a745; /* green color when valid */
+  }
+  
+.button2{
+    font-size:16px;
+    color:brown;
+    background-color:white;
+    border-color:white;
+}
